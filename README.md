@@ -21,7 +21,7 @@ A responsive, production-ready React + TypeScript + Vite interactive art experie
 ## Key Principles
 
 - **Zero Predefined Images**: 100% procedural digital oil painting on canvas; no static images or masks.
-- **Heartfelt Bottom Dedication**: Elegant typographic presentation at the bottom ("take care of your self pragya and bahut jald milte hai") harmonizing with the linen paper aesthetic and accompanying the accessible replay control.
+- **Heartfelt Bottom Dedication**: Elegant typographic presentation at the bottom ("take care of your self ishika and bahut jald milte hai") harmonizing with the linen paper aesthetic and accompanying the accessible replay control.
 - **Duration**: ~21-second choreographed sequence (exceeds the 5-second minimum).
 - **Accessible Replay**: Keyboard-friendly and subtle icon replay button (`RotateCcw`), plus click-to-replay on the painting frame.
 - **Reduced Motion Support**: Instantly displays the complete finished painting for users with `prefers-reduced-motion: reduce`.
