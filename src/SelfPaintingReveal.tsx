@@ -61,7 +61,7 @@ export function SelfPaintingReveal({
   altText = 'A lush procedural floral painting with coral rose, midnight blue, flame orange, golden marigold, white anemone, peacock teal, vibrant magenta, and soft peach blossoms in a decorative ceramic vase',
   onAnimationComplete,
   className = '',
-  message = 'Hi Ishika i brought some virtual flowers for you',
+  message = 'Hi Nirali i brought some virtual flowers for you',
 }: SelfPaintingRevealProps) {
   const reducedMotion = useReducedMotion();
 
